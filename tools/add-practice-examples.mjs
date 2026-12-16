@@ -1,6 +1,24 @@
 import fs from 'node:fs';
 
 const examples = {
+  'brick-break-strategy': {
+    title: '벽 반사 뒤 공이 도착할 위치 계산하기',
+    intro: '아래는 반사를 이해하기 위한 단순화한 예시입니다. 공 중심이 움직일 수 있는 가로 범위를 0~100, 현재 위치를 x=80으로 두고, 패들 높이까지 내려오는 동안 오른쪽으로 40만큼 이동한다고 가정합니다. 벽돌이나 아이템 충돌은 없습니다.',
+    board: '왼쪽 벽 0                 오른쪽 벽 100\n현재 공 x=80 → 오른쪽 아래로 이동\n패들 높이까지 가로 이동량: +40',
+    question: '패들을 오른쪽 끝에 둘까요, x=80 부근에 둘까요?',
+    answer: 'x=80 부근이 예상 도착 지점입니다. 공은 오른쪽 벽까지 20을 이동한 뒤 남은 20만큼 왼쪽으로 되돌아옵니다. 현재 공을 계속 따라 오른쪽 끝으로 가면 반사 후 돌아오는 공을 놓칠 수 있습니다. 실제 판에서는 공 반지름과 패들 폭 때문에 정확한 좌표는 달라집니다.',
+    followup: '현재 위치가 x=90이고 같은 시간 동안 오른쪽으로 40 이동한다면 벽까지 10, 반사 뒤 왼쪽으로 30이므로 예상 도착점은 x=70입니다. 공이 벽돌에 맞아 방향이 바뀌면 이전 계산을 버리고 새 궤적부터 다시 봅니다.',
+    mistake: '패들을 움직여 공을 받는 것과 반사각으로 남은 벽돌을 겨냥하는 것은 연속된 두 판단입니다. 먼저 공이 패들 범위 안에 도착하게 하고, 여유가 있을 때 맞는 위치를 조절하세요. 목숨이 적다면 아이템보다 복귀 지점을 우선합니다.',
+  },
+  'snake-garden-guide': {
+    title: '먹이는 가깝지만 출구가 없는 길',
+    intro: '벽으로 둘러싸인 작은 통로를 따로 그린 학습용 도식입니다. #은 벽, H는 머리, F는 먹이, 점은 빈칸입니다. 머리는 오른쪽을 향하며 몸은 머리 왼쪽으로 이어져 있다고 가정합니다.',
+    board: '########\n...HF###\n...#####\n........',
+    question: '바로 오른쪽 먹이를 먹으면 다음 이동은 안전할까요?',
+    answer: '안전하지 않습니다. F의 위·오른쪽·아래가 벽이고 왼쪽은 방금 이동해 온 몸통입니다. 먹이를 먹는 데 성공해도 다음 이동의 출구가 없습니다. 현재 H 아래도 벽이므로 이 도식에서는 위기로 들어온 이전 선택부터 복기해야 합니다.',
+    followup: 'F 아래 벽을 빈칸으로 바꾸면 먹이를 먹고 아래로 빠져나갈 후보 경로가 생깁니다. 그래도 그 다음 칸의 벽·몸통까지 확인해야 합니다. 한 칸이 열려 있다는 사실만으로 긴 몸 전체가 통과할 수 있는 것은 아닙니다.',
+    mistake: '먹이까지의 거리만 보고 이동하면 먹은 직후 몸이 길어지는 상황을 놓칩니다. 먹이 도착, 다음 회전, 큰 순환 경로로 복귀하는 세 구간을 함께 보세요. 꼬리가 곧 비울 것이라는 예상만으로 현재 몸통 칸에 진입하지 마세요.',
+  },
   'mines-beginner-guide': {
     title: '닫힌 칸 세 개로 배우는 확정 추론',
     intro: '아래는 경계의 일부만 따로 그린 학습용 도식입니다. A·B·C는 닫힌 칸이며, 각 숫자에 닿는 미확인 칸은 설명에 적힌 칸뿐이라고 가정합니다. 실제 판에서는 도식 밖의 인접 칸도 반드시 세어야 합니다.',
@@ -49,7 +67,7 @@ for (const [id, item] of Object.entries(examples)) {
   html = html.replace('</article>', `${block}\n</article>`);
   html = html.replace(/"dateModified":"[^"]+"/g, '"dateModified":"2026-12-16"');
   fs.writeFileSync(file, html.replace(/[\t ]+$/gm, ''));
-  const gameId = { 'mines-beginner-guide': 'mines', 'twenty-48-strategy': 'twenty-48', 'sudoku-classic-guide': 'sudoku-mini' }[id];
+  const gameId = { 'brick-break-strategy': 'brick-break', 'snake-garden-guide': 'snake-garden', 'mines-beginner-guide': 'mines', 'twenty-48-strategy': 'twenty-48', 'sudoku-classic-guide': 'sudoku-mini' }[id];
   const gameFile = `public/games/${gameId}/index.html`;
   let gameHtml = fs.readFileSync(gameFile, 'utf8');
   gameHtml = gameHtml.replace(/\s*<!-- PRACTICE_LINK_START -->[\s\S]*?<!-- PRACTICE_LINK_END -->/g, '');

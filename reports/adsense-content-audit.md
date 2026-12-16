@@ -17,11 +17,11 @@
 | 유지 | mines | 지뢰찾기 클래식 | 1127 | index | 있음 |
 | 유지 | block-drop-classic | 블록 드롭 클래식 | 1002 | index | 있음 |
 | 유지 | connect-four | 사목 미니 | 983 | index | 있음 |
-| 유지 | brick-break | 벽돌깨기 미니 | 952 | index | 있음 |
+| 유지 | brick-break | 벽돌깨기 미니 | 969 | index | 있음 |
 | 유지 | sudoku-mini | 스도쿠 클래식 | 877 | index | 있음 |
 | 유지 | twenty-48 | 2048 한판 | 859 | index | 있음 |
 | 유지 | simon | 사이먼 게임 | 843 | index | 있음 |
-| 유지 | snake-garden | 뱀의 정원 | 780 | index | 있음 |
+| 유지 | snake-garden | 뱀의 정원 | 795 | index | 있음 |
 | 유지 | tic-tac-toe | 틱택토 Tic-Tac-Toe | 776 | index | 있음 |
 | 유지 | hangman | 행맨 | 690 | index | 있음 |
 | 유지 | pong-rally | 퐁 랠리 | 681 | index | 있음 |
@@ -82,7 +82,9 @@
 | 유지 | twenty-48-strategy | 2048 초보 전략: 큰 타일을 만드는 모서리 운영법 | 837 | index | 있음 |
 | 유지 | connect-four-strategy | 사목 Connect Four 공략: 중앙과 이중 위협을 읽는 순서 | 756 | index | 있음 |
 | 유지 | mines-beginner-guide | 지뢰찾기 기본 규칙: 숫자 힌트로 안전한 칸 찾는 법 | 737 | index | 있음 |
+| 유지 | brick-break-strategy | 벽돌깨기 초보 공략: 패들 위치와 반사각 이해하기 | 718 | index | 있음 |
 | 유지 | sudoku-classic-guide | 스도쿠 입문 공략: 후보 메모로 확정 숫자 찾는 법 | 711 | index | 있음 |
+| 유지 | snake-garden-guide | 스네이크 게임 오래 버티는 법: 막다른 길을 피하는 경로 판단 | 704 | index | 있음 |
 | 유지 | block-drop-beginner | 블록 드롭 클래식 초보 가이드: 빈칸을 줄이는 배치법 | 690 | index | 있음 |
 | 유지 | simon-strategy | 사이먼 게임 공략: 긴 순서를 덩어리와 리듬으로 기억하는 법 | 639 | index | 있음 |
 | 유지 | tic-tac-toe-strategy | 틱택토 전략 가이드: 지지 않는 첫 수와 막는 순서 | 604 | index | 있음 |
@@ -90,8 +92,6 @@
 | 유지 | short-break-web-games | 짧은 휴식 시간에 하기 좋은 무료 웹게임 고르는 법 | 582 | index | 있음 |
 | 유지 | memory-game-tips | 기억력 게임 잘하는 법: 위치를 오래 기억하는 작은 습관 | 570 | index | 있음 |
 | 유지 | browser-game-benefits | 무료 브라우저 게임의 장점과 주의할 점 | 550 | index | 있음 |
-| 유지 | snake-garden-guide | 스네이크 게임 오래 버티는 법: 막다른 길을 피하는 경로 판단 | 548 | index | 있음 |
-| 유지 | brick-break-strategy | 벽돌깨기 초보 공략: 패들 위치와 반사각 이해하기 | 534 | index | 있음 |
 | 보강 대기 | number-vault-strategy | 숫자 금고 공략: 1~500 UP/DOWN·중간값·최소 시도·저장 | 1792 | noindex | 없음 |
 | 보강 대기 | perfume-workshop-strategy | 향수 소트 공략: 빈 병·묶음 이동·최소 이동·최단 시간 전략 | 1773 | noindex | 없음 |
 | 보강 대기 | math-climb-strategy | 수학 등산 공략: 12~18구간·콤보·점수·제한시간 전략 | 1548 | noindex | 없음 |

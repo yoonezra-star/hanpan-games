@@ -84,7 +84,22 @@
           <li>남은 벽돌이 구석에 있을 때만 가장자리 반사를 적극 사용합니다.</li>
           <li>모바일에서는 손가락이 공을 가리지 않도록 아래쪽 조작을 유지합니다.</li>
         </ul>
-      </article>
+
+<!-- PRACTICE_EXAMPLE_START -->
+<section aria-labelledby="practice-example-title">
+<h2 id="practice-example-title">벽 반사 뒤 공이 도착할 위치 계산하기</h2>
+<p>아래는 반사를 이해하기 위한 단순화한 예시입니다. 공 중심이 움직일 수 있는 가로 범위를 0~100, 현재 위치를 x=80으로 두고, 패들 높이까지 내려오는 동안 오른쪽으로 40만큼 이동한다고 가정합니다. 벽돌이나 아이템 충돌은 없습니다.</p>
+<pre style="overflow-x:auto;padding:16px;border:1px solid currentColor;line-height:1.8" aria-label="연습 문제의 조건">왼쪽 벽 0                 오른쪽 벽 100
+현재 공 x=80 → 오른쪽 아래로 이동
+패들 높이까지 가로 이동량: +40</pre>
+<h3>직접 판단해 보기</h3><p>패들을 오른쪽 끝에 둘까요, x=80 부근에 둘까요?</p>
+<details><summary>정답과 판단 근거 확인</summary><p>x=80 부근이 예상 도착 지점입니다. 공은 오른쪽 벽까지 20을 이동한 뒤 남은 20만큼 왼쪽으로 되돌아옵니다. 현재 공을 계속 따라 오른쪽 끝으로 가면 반사 후 돌아오는 공을 놓칠 수 있습니다. 실제 판에서는 공 반지름과 패들 폭 때문에 정확한 좌표는 달라집니다.</p></details>
+<h3>조건을 바꿔 다시 풀기</h3><p>현재 위치가 x=90이고 같은 시간 동안 오른쪽으로 40 이동한다면 벽까지 10, 반사 뒤 왼쪽으로 30이므로 예상 도착점은 x=70입니다. 공이 벽돌에 맞아 방향이 바뀌면 이전 계산을 버리고 새 궤적부터 다시 봅니다.</p>
+<h3>이 예시에서 피할 실수</h3><p>패들을 움직여 공을 받는 것과 반사각으로 남은 벽돌을 겨냥하는 것은 연속된 두 판단입니다. 먼저 공이 패들 범위 안에 도착하게 하고, 여유가 있을 때 맞는 위치를 조절하세요. 목숨이 적다면 아이템보다 복귀 지점을 우선합니다.</p>
+<p><small>학습용 예시 보강: <time datetime="2026-12-16">2026년 12월 16일</time></small></p>
+</section>
+<!-- PRACTICE_EXAMPLE_END -->
+</article>
 
       <section id="related-games" class="featured-games" aria-labelledby="related-games-title">
         <div class="section-heading">
@@ -144,7 +159,7 @@
       </nav>
       <p class="copyright">© <span id="year"></span> Hanpan Game. All rights reserved.</p>
     </footer>
-    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"벽돌깨기 초보 공략: 패들 위치와 반사각 이해하기","description":"벽돌깨기에서 공을 오래 살리고 점수를 안정적으로 올리기 위한 패들 위치, 반사각, 콤보와 드롭 아이템 운영법을 정리했습니다.","datePublished":"2026-07-22","dateModified":"2026-08-14","inLanguage":"ko-KR","mainEntityOfPage":"https://hanpangames.kr/guides/brick-break-strategy/","author":{"@type":"Organization","name":"Hanpan Game"},"publisher":{"@type":"Organization","name":"Hanpan Game","url":"https://hanpangames.kr"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://hanpangames.kr/"},{"@type":"ListItem","position":2,"name":"가이드","item":"https://hanpangames.kr/guides/"},{"@type":"ListItem","position":3,"name":"벽돌깨기 초보 공략: 패들 위치와 반사각 이해하기","item":"https://hanpangames.kr/guides/brick-break-strategy/"}]}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"벽돌깨기 초보 공략: 패들 위치와 반사각 이해하기","description":"벽돌깨기에서 공을 오래 살리고 점수를 안정적으로 올리기 위한 패들 위치, 반사각, 콤보와 드롭 아이템 운영법을 정리했습니다.","datePublished":"2026-07-22","dateModified":"2026-12-16","inLanguage":"ko-KR","mainEntityOfPage":"https://hanpangames.kr/guides/brick-break-strategy/","author":{"@type":"Organization","name":"Hanpan Game"},"publisher":{"@type":"Organization","name":"Hanpan Game","url":"https://hanpangames.kr"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://hanpangames.kr/"},{"@type":"ListItem","position":2,"name":"가이드","item":"https://hanpangames.kr/guides/"},{"@type":"ListItem","position":3,"name":"벽돌깨기 초보 공략: 패들 위치와 반사각 이해하기","item":"https://hanpangames.kr/guides/brick-break-strategy/"}]}]}</script>
     <script src="/assets/app.js?v=20260820-blockdrop" defer></script>
   </body>
 </html>

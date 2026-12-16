@@ -88,7 +88,23 @@
           <li>몸이 길어지면 큰 사각형 순환 패턴을 만듭니다.</li>
           <li>모바일에서는 한 칸 앞을 보고 방향을 준비합니다.</li>
         </ul>
-      </article>
+
+<!-- PRACTICE_EXAMPLE_START -->
+<section aria-labelledby="practice-example-title">
+<h2 id="practice-example-title">먹이는 가깝지만 출구가 없는 길</h2>
+<p>벽으로 둘러싸인 작은 통로를 따로 그린 학습용 도식입니다. #은 벽, H는 머리, F는 먹이, 점은 빈칸입니다. 머리는 오른쪽을 향하며 몸은 머리 왼쪽으로 이어져 있다고 가정합니다.</p>
+<pre style="overflow-x:auto;padding:16px;border:1px solid currentColor;line-height:1.8" aria-label="연습 문제의 조건">########
+...HF###
+...#####
+........</pre>
+<h3>직접 판단해 보기</h3><p>바로 오른쪽 먹이를 먹으면 다음 이동은 안전할까요?</p>
+<details><summary>정답과 판단 근거 확인</summary><p>안전하지 않습니다. F의 위·오른쪽·아래가 벽이고 왼쪽은 방금 이동해 온 몸통입니다. 먹이를 먹는 데 성공해도 다음 이동의 출구가 없습니다. 현재 H 아래도 벽이므로 이 도식에서는 위기로 들어온 이전 선택부터 복기해야 합니다.</p></details>
+<h3>조건을 바꿔 다시 풀기</h3><p>F 아래 벽을 빈칸으로 바꾸면 먹이를 먹고 아래로 빠져나갈 후보 경로가 생깁니다. 그래도 그 다음 칸의 벽·몸통까지 확인해야 합니다. 한 칸이 열려 있다는 사실만으로 긴 몸 전체가 통과할 수 있는 것은 아닙니다.</p>
+<h3>이 예시에서 피할 실수</h3><p>먹이까지의 거리만 보고 이동하면 먹은 직후 몸이 길어지는 상황을 놓칩니다. 먹이 도착, 다음 회전, 큰 순환 경로로 복귀하는 세 구간을 함께 보세요. 꼬리가 곧 비울 것이라는 예상만으로 현재 몸통 칸에 진입하지 마세요.</p>
+<p><small>학습용 예시 보강: <time datetime="2026-12-16">2026년 12월 16일</time></small></p>
+</section>
+<!-- PRACTICE_EXAMPLE_END -->
+</article>
 
       <section id="related-games" class="featured-games" aria-labelledby="related-games-title">
         <div class="section-heading">
@@ -148,7 +164,7 @@
       </nav>
       <p class="copyright">© <span id="year"></span> Hanpan Game. All rights reserved.</p>
     </footer>
-    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"스네이크 게임 오래 버티는 법: 막다른 길을 피하는 경로 판단","description":"스네이크 게임에서 몸이 길어질수록 필요한 회전 공간, 가장자리 운영, 먹이 접근 순서, 위기 탈출법을 설명합니다.","datePublished":"2026-07-22","dateModified":"2026-10-02","inLanguage":"ko-KR","mainEntityOfPage":"https://hanpangames.kr/guides/snake-garden-guide/","author":{"@type":"Organization","name":"Hanpan Game"},"publisher":{"@type":"Organization","name":"Hanpan Game","url":"https://hanpangames.kr"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://hanpangames.kr/"},{"@type":"ListItem","position":2,"name":"가이드","item":"https://hanpangames.kr/guides/"},{"@type":"ListItem","position":3,"name":"스네이크 게임 오래 버티는 법: 막다른 길을 피하는 경로 판단","item":"https://hanpangames.kr/guides/snake-garden-guide/"}]}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"스네이크 게임 오래 버티는 법: 막다른 길을 피하는 경로 판단","description":"스네이크 게임에서 몸이 길어질수록 필요한 회전 공간, 가장자리 운영, 먹이 접근 순서, 위기 탈출법을 설명합니다.","datePublished":"2026-07-22","dateModified":"2026-12-16","inLanguage":"ko-KR","mainEntityOfPage":"https://hanpangames.kr/guides/snake-garden-guide/","author":{"@type":"Organization","name":"Hanpan Game"},"publisher":{"@type":"Organization","name":"Hanpan Game","url":"https://hanpangames.kr"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://hanpangames.kr/"},{"@type":"ListItem","position":2,"name":"가이드","item":"https://hanpangames.kr/guides/"},{"@type":"ListItem","position":3,"name":"스네이크 게임 오래 버티는 법: 막다른 길을 피하는 경로 판단","item":"https://hanpangames.kr/guides/snake-garden-guide/"}]}]}</script>
     <script src="/assets/app.js?v=20260820-blockdrop" defer></script>
   </body>
 </html>
