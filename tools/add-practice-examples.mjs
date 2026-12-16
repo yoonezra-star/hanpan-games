@@ -1,6 +1,15 @@
 import fs from 'node:fs';
 
 const examples = {
+  'tic-tac-toe-strategy': {
+    title: '상대의 대각선 모서리 포크 막기',
+    intro: 'X가 먼저 시작해 왼쪽 위와 오른쪽 아래를 차지하고, O가 중앙에 있는 상황입니다. 지금은 O 차례입니다. 숫자는 위에서 아래, 왼쪽에서 오른쪽 순서의 칸 번호입니다.',
+    board: '칸 번호          현재 보드\n1 | 2 | 3       X | . | .\n4 | 5 | 6       . | O | .\n7 | 8 | 9       . | . | X',
+    question: 'O는 모서리 3번과 변의 가운데 2번 중 어디에 두는 편이 안전할까요?',
+    answer: '2번이 안전합니다. O가 2번에 두면 2·5·8의 즉시 승리 위협이 생겨 X는 8번을 막아야 합니다. O는 이후 X의 7·8·9 위협을 7번으로 막을 수 있습니다. 그 뒤에도 양쪽이 최선으로 두면 무승부입니다. 대칭인 4·6·8번도 같은 원리로 대응할 수 있습니다.',
+    followup: 'O가 3번 모서리에 두면 X는 7번에 둘 수 있습니다. X의 1·4·7과 7·8·9 두 줄이 동시에 두 돌이 되므로 O는 4번과 8번을 한 수로 모두 막을 수 없습니다. 보드에 이 순서를 직접 표시해 두 위협이 생기는지 확인하세요.',
+    mistake: '중앙 다음에는 무조건 모서리라는 규칙만 따르면 이 배치에서 포크를 허용합니다. 내 즉시 승리, 상대의 즉시 승리 차단, 상대 포크 차단을 현재 보드에서 차례로 확인하세요. 이 예시에서 변을 고르는 이유는 상대에게 차단 수를 강제하기 때문입니다.',
+  },
   'brick-break-strategy': {
     title: '벽 반사 뒤 공이 도착할 위치 계산하기',
     intro: '아래는 반사를 이해하기 위한 단순화한 예시입니다. 공 중심이 움직일 수 있는 가로 범위를 0~100, 현재 위치를 x=80으로 두고, 패들 높이까지 내려오는 동안 오른쪽으로 40만큼 이동한다고 가정합니다. 벽돌이나 아이템 충돌은 없습니다.',
@@ -67,7 +76,7 @@ for (const [id, item] of Object.entries(examples)) {
   html = html.replace('</article>', `${block}\n</article>`);
   html = html.replace(/"dateModified":"[^"]+"/g, '"dateModified":"2026-12-16"');
   fs.writeFileSync(file, html.replace(/[\t ]+$/gm, ''));
-  const gameId = { 'brick-break-strategy': 'brick-break', 'snake-garden-guide': 'snake-garden', 'mines-beginner-guide': 'mines', 'twenty-48-strategy': 'twenty-48', 'sudoku-classic-guide': 'sudoku-mini' }[id];
+  const gameId = { 'tic-tac-toe-strategy': 'tic-tac-toe', 'brick-break-strategy': 'brick-break', 'snake-garden-guide': 'snake-garden', 'mines-beginner-guide': 'mines', 'twenty-48-strategy': 'twenty-48', 'sudoku-classic-guide': 'sudoku-mini' }[id];
   const gameFile = `public/games/${gameId}/index.html`;
   let gameHtml = fs.readFileSync(gameFile, 'utf8');
   gameHtml = gameHtml.replace(/\s*<!-- PRACTICE_LINK_START -->[\s\S]*?<!-- PRACTICE_LINK_END -->/g, '');
