@@ -1134,3 +1134,4 @@ for (const guide of guides) {
 
 fs.writeFileSync(path.join(publicDir, "guides", "index.html"), guideIndexHtml(), "utf8");
 console.log(`Generated ${guides.length} editorial guide pages.`);
+await import('./add-practice-examples.mjs');

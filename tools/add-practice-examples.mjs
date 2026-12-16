@@ -49,5 +49,12 @@ for (const [id, item] of Object.entries(examples)) {
   html = html.replace('</article>', `${block}\n</article>`);
   html = html.replace(/"dateModified":"[^"]+"/g, '"dateModified":"2026-12-16"');
   fs.writeFileSync(file, html.replace(/[\t ]+$/gm, ''));
+  const gameId = { 'mines-beginner-guide': 'mines', 'twenty-48-strategy': 'twenty-48', 'sudoku-classic-guide': 'sudoku-mini' }[id];
+  const gameFile = `public/games/${gameId}/index.html`;
+  let gameHtml = fs.readFileSync(gameFile, 'utf8');
+  gameHtml = gameHtml.replace(/\s*<!-- PRACTICE_LINK_START -->[\s\S]*?<!-- PRACTICE_LINK_END -->/g, '');
+  const practiceLink = `\n<!-- PRACTICE_LINK_START --><p><a href="/guides/${id}/#practice-example-title">연습 문제: ${item.title}</a> — 조건을 읽고 판단한 뒤 정답과 근거를 확인하세요.</p><!-- PRACTICE_LINK_END -->\n`;
+  gameHtml = gameHtml.replace('</article>', `${practiceLink}</article>`);
+  fs.writeFileSync(gameFile, gameHtml.replace(/[\t ]+$/gm, ''));
   console.log(`Updated ${id}`);
 }

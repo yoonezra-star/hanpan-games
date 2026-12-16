@@ -14,13 +14,13 @@
 | --- | --- | --- | ---: | --- | --- |
 | 유지 | freecell-classic | 프리셀 클래식 | 1335 | index | 있음 |
 | 유지 | card-solitaire | 카드 솔리테어 | 1242 | index | 있음 |
-| 유지 | mines | 지뢰찾기 클래식 | 1110 | index | 있음 |
+| 유지 | mines | 지뢰찾기 클래식 | 1127 | index | 있음 |
 | 유지 | block-drop-classic | 블록 드롭 클래식 | 1002 | index | 있음 |
 | 유지 | connect-four | 사목 미니 | 983 | index | 있음 |
 | 유지 | brick-break | 벽돌깨기 미니 | 952 | index | 있음 |
-| 유지 | sudoku-mini | 스도쿠 클래식 | 862 | index | 있음 |
+| 유지 | sudoku-mini | 스도쿠 클래식 | 877 | index | 있음 |
+| 유지 | twenty-48 | 2048 한판 | 859 | index | 있음 |
 | 유지 | simon | 사이먼 게임 | 843 | index | 있음 |
-| 유지 | twenty-48 | 2048 한판 | 843 | index | 있음 |
 | 유지 | snake-garden | 뱀의 정원 | 780 | index | 있음 |
 | 유지 | tic-tac-toe | 틱택토 Tic-Tac-Toe | 776 | index | 있음 |
 | 유지 | hangman | 행맨 | 690 | index | 있음 |
