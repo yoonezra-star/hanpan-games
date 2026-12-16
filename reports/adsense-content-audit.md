@@ -79,8 +79,8 @@
 | 유지 | freecell-classic-strategy | 프리셀 클래식 공략: 임시칸과 빈 열을 남기는 카드 이동 순서 | 1258 | index | 있음 |
 | 유지 | pong-rally-strategy | 퐁 랠리 공략: 7점제·반사각·AI 추적·랠리 가속 | 1247 | index | 있음 |
 | 유지 | card-solitaire-strategy | 카드 솔리테어 공략: 클론다이크에서 막히지 않는 카드 이동 순서 | 953 | index | 있음 |
+| 유지 | tic-tac-toe-strategy | 틱택토 전략 가이드: 지지 않는 첫 수와 막는 순서 | 856 | index | 있음 |
 | 유지 | twenty-48-strategy | 2048 초보 전략: 큰 타일을 만드는 모서리 운영법 | 837 | index | 있음 |
-| 유지 | tic-tac-toe-strategy | 틱택토 전략 가이드: 지지 않는 첫 수와 막는 순서 | 804 | index | 있음 |
 | 유지 | connect-four-strategy | 사목 Connect Four 공략: 중앙과 이중 위협을 읽는 순서 | 756 | index | 있음 |
 | 유지 | mines-beginner-guide | 지뢰찾기 기본 규칙: 숫자 힌트로 안전한 칸 찾는 법 | 737 | index | 있음 |
 | 유지 | brick-break-strategy | 벽돌깨기 초보 공략: 패들 위치와 반사각 이해하기 | 718 | index | 있음 |

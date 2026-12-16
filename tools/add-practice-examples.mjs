@@ -84,6 +84,26 @@ for (const [id, item] of Object.entries(examples)) {
 </section>
 <!-- PRACTICE_EXAMPLE_END -->`;
   html = html.replace('</article>', `${block}\n</article>`);
+  if (id === 'tic-tac-toe-strategy') {
+    html = html.replace(/\s*<!-- TIC_PRACTICE_START -->[\s\S]*?<!-- TIC_PRACTICE_END -->/g, '');
+    html = html.replace('</article>', `
+<!-- TIC_PRACTICE_START -->
+<section id="ticPractice" aria-labelledby="ticPracticeTitle">
+<h2 id="ticPracticeTitle">틱택토 전술 연습장</h2>
+<p>승리 수 찾기, 상대 위협 차단, 포크 방어를 세 개의 고정 보드로 연습합니다. 오답을 선택하면 이유를 읽고 다시 고를 수 있으며, 결과는 첫 선택 정답 수로 표시합니다.</p>
+<img src="/assets/game-art/tic-tac-toe.webp" alt="한판게임 틱택토 게임 화면" width="640" height="360" loading="lazy" style="max-width:100%;height:auto">
+<noscript><p>전술 연습은 JavaScript가 필요합니다. 위 학습용 보드의 정답과 수순은 스크립트 없이도 펼쳐 볼 수 있습니다.</p></noscript>
+<p data-status role="status">연습 준비 중</p>
+<div data-board aria-label="전술 문제 보드"></div>
+<p data-feedback aria-live="polite" aria-atomic="true"></p>
+<button type="button" class="button primary" data-next disabled>다음 문제</button>
+<button type="button" class="button secondary" data-reset>처음부터 연습</button>
+</section>
+<style>#ticPractice [data-board]{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;max-width:330px;aspect-ratio:1;gap:6px}#ticPractice [data-board] button{min-width:0;min-height:44px;border:2px solid currentColor;background:#fff;color:#222;font-size:32px;font-weight:700;border-radius:4px}#ticPractice [data-board] button:disabled{opacity:1;background:#ececec;color:#333}#ticPractice [data-board] button:not(:disabled):hover{background:#fff4ba}#ticPractice button:focus-visible{outline:3px solid #1869ac;outline-offset:3px}#ticPractice [data-feedback]{min-height:96px}</style>
+<script src="/assets/tic-practice.js" defer></script>
+<!-- TIC_PRACTICE_END -->
+</article>`);
+  }
   html = html.replace(/"dateModified":"[^"]+"/g, '"dateModified":"2026-12-16"');
   fs.writeFileSync(file, html.replace(/[\t ]+$/gm, ''));
   const gameId = { 'tic-tac-toe-strategy': 'tic-tac-toe', 'brick-break-strategy': 'brick-break', 'snake-garden-guide': 'snake-garden', 'mines-beginner-guide': 'mines', 'twenty-48-strategy': 'twenty-48', 'sudoku-classic-guide': 'sudoku-mini' }[id];
