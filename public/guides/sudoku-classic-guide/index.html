@@ -93,7 +93,22 @@
           <li>같은 후보 두 개만 가진 두 칸이 있는지 확인합니다.</li>
           <li>오류나 힌트를 본 뒤에는 숫자의 근거를 다시 확인합니다.</li>
         </ul>
-      </article>
+
+<!-- PRACTICE_EXAMPLE_START -->
+<section aria-labelledby="practice-example-title">
+<h2 id="practice-example-title">후보가 둘이어도 숫자를 확정하는 경우</h2>
+<p>한 행의 빈칸 세 개에 들어갈 숫자가 2·5·8뿐이라고 가정합니다. 후보는 같은 열과 3×3 박스의 숫자까지 제외한 결과입니다. A·B·C는 이 행의 서로 다른 빈칸입니다.</p>
+<pre style="overflow-x:auto;padding:16px;border:1px solid currentColor;line-height:1.8" aria-label="연습 문제의 조건">A 후보: {2, 5}
+B 후보: {2, 5}
+C 후보: {5, 8}</pre>
+<h3>직접 판단해 보기</h3><p>어느 칸부터 확정할 수 있을까요?</p>
+<details><summary>정답과 판단 근거 확인</summary><p>C는 8입니다. 이 행에서 8을 넣을 수 있는 곳이 C뿐이기 때문입니다. A와 B가 2와 5를 나눠 가져야 한다는 후보 쌍으로 생각해도 같은 결론을 얻습니다. A와 B의 순서는 아직 정할 수 없습니다.</p></details>
+<h3>조건을 바꿔 다시 풀기</h3><p>C를 8로 채운 뒤 같은 열과 박스에서 8 후보를 지우세요. 단, 이 행에 표시하지 않은 다른 빈칸이 있거나 후보를 빠뜨렸다면 결론은 달라집니다. 후보 목록의 완전성이 추론의 전제입니다.</p>
+<h3>이 예시에서 피할 실수</h3><p>후보가 두 개인 칸을 무작정 찍으면 이후 입력이 모두 그 추측에 의존하게 됩니다. 확정 근거가 없다면 메모로 남기고 다른 행·열·박스에서 특정 숫자의 유일한 자리를 찾으세요.</p>
+<p><small>학습용 예시 보강: <time datetime="2026-12-16">2026년 12월 16일</time></small></p>
+</section>
+<!-- PRACTICE_EXAMPLE_END -->
+</article>
 
       <section id="related-games" class="featured-games" aria-labelledby="related-games-title">
         <div class="section-heading">
@@ -153,7 +168,7 @@
       </nav>
       <p class="copyright">© <span id="year"></span> Hanpan Game. All rights reserved.</p>
     </footer>
-    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"스도쿠 입문 공략: 후보 메모로 확정 숫자 찾는 법","description":"9x9 스도쿠에서 행, 열, 3x3 박스의 빠진 숫자를 찾고 후보 메모, 싱글, 교차 제거로 퍼즐을 푸는 순서를 설명합니다.","datePublished":"2026-08-20","dateModified":"2026-10-02","inLanguage":"ko-KR","mainEntityOfPage":"https://hanpangames.kr/guides/sudoku-classic-guide/","author":{"@type":"Organization","name":"Hanpan Game"},"publisher":{"@type":"Organization","name":"Hanpan Game","url":"https://hanpangames.kr"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://hanpangames.kr/"},{"@type":"ListItem","position":2,"name":"가이드","item":"https://hanpangames.kr/guides/"},{"@type":"ListItem","position":3,"name":"스도쿠 입문 공략: 후보 메모로 확정 숫자 찾는 법","item":"https://hanpangames.kr/guides/sudoku-classic-guide/"}]}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"스도쿠 입문 공략: 후보 메모로 확정 숫자 찾는 법","description":"9x9 스도쿠에서 행, 열, 3x3 박스의 빠진 숫자를 찾고 후보 메모, 싱글, 교차 제거로 퍼즐을 푸는 순서를 설명합니다.","datePublished":"2026-08-20","dateModified":"2026-12-16","inLanguage":"ko-KR","mainEntityOfPage":"https://hanpangames.kr/guides/sudoku-classic-guide/","author":{"@type":"Organization","name":"Hanpan Game"},"publisher":{"@type":"Organization","name":"Hanpan Game","url":"https://hanpangames.kr"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://hanpangames.kr/"},{"@type":"ListItem","position":2,"name":"가이드","item":"https://hanpangames.kr/guides/"},{"@type":"ListItem","position":3,"name":"스도쿠 입문 공략: 후보 메모로 확정 숫자 찾는 법","item":"https://hanpangames.kr/guides/sudoku-classic-guide/"}]}]}</script>
     <script src="/assets/app.js?v=20260820-blockdrop" defer></script>
   </body>
 </html>

@@ -1,6 +1,6 @@
 # AdSense 콘텐츠 품질 감사
 
-- 기준일: 2026-10-03
+- 기준일: 2026-12-16
 - 대표 게임: 20개
 - 보강 대기 게임: 25개
 - 핵심 가이드: 19개
@@ -79,16 +79,16 @@
 | 유지 | pong-rally-strategy | 퐁 랠리 공략: 7점제·반사각·AI 추적·랠리 가속 | 1247 | index | 있음 |
 | 유지 | freecell-classic-strategy | 프리셀 클래식 공략: 임시칸과 빈 열을 남기는 카드 이동 순서 | 1059 | index | 있음 |
 | 유지 | card-solitaire-strategy | 카드 솔리테어 공략: 클론다이크에서 막히지 않는 카드 이동 순서 | 953 | index | 있음 |
+| 유지 | twenty-48-strategy | 2048 초보 전략: 큰 타일을 만드는 모서리 운영법 | 837 | index | 있음 |
 | 유지 | connect-four-strategy | 사목 Connect Four 공략: 중앙과 이중 위협을 읽는 순서 | 756 | index | 있음 |
+| 유지 | mines-beginner-guide | 지뢰찾기 기본 규칙: 숫자 힌트로 안전한 칸 찾는 법 | 737 | index | 있음 |
+| 유지 | sudoku-classic-guide | 스도쿠 입문 공략: 후보 메모로 확정 숫자 찾는 법 | 711 | index | 있음 |
 | 유지 | block-drop-beginner | 블록 드롭 클래식 초보 가이드: 빈칸을 줄이는 배치법 | 690 | index | 있음 |
-| 유지 | twenty-48-strategy | 2048 초보 전략: 큰 타일을 만드는 모서리 운영법 | 673 | index | 있음 |
 | 유지 | simon-strategy | 사이먼 게임 공략: 긴 순서를 덩어리와 리듬으로 기억하는 법 | 639 | index | 있음 |
 | 유지 | tic-tac-toe-strategy | 틱택토 전략 가이드: 지지 않는 첫 수와 막는 순서 | 604 | index | 있음 |
-| 유지 | mines-beginner-guide | 지뢰찾기 기본 규칙: 숫자 힌트로 안전한 칸 찾는 법 | 585 | index | 있음 |
 | 유지 | mobile-browser-game-tips | 모바일 브라우저 게임을 편하게 즐기는 조작 팁 | 582 | index | 있음 |
 | 유지 | short-break-web-games | 짧은 휴식 시간에 하기 좋은 무료 웹게임 고르는 법 | 582 | index | 있음 |
 | 유지 | memory-game-tips | 기억력 게임 잘하는 법: 위치를 오래 기억하는 작은 습관 | 570 | index | 있음 |
-| 유지 | sudoku-classic-guide | 스도쿠 입문 공략: 후보 메모로 확정 숫자 찾는 법 | 562 | index | 있음 |
 | 유지 | browser-game-benefits | 무료 브라우저 게임의 장점과 주의할 점 | 550 | index | 있음 |
 | 유지 | snake-garden-guide | 스네이크 게임 오래 버티는 법: 막다른 길을 피하는 경로 판단 | 548 | index | 있음 |
 | 유지 | brick-break-strategy | 벽돌깨기 초보 공략: 패들 위치와 반사각 이해하기 | 534 | index | 있음 |

@@ -89,7 +89,22 @@
           <li>필요한 지뢰 수가 채워진 숫자 주변의 나머지 칸을 엽니다.</li>
           <li>추측 구간은 가능한 한 마지막으로 미룹니다.</li>
         </ul>
-      </article>
+
+<!-- PRACTICE_EXAMPLE_START -->
+<section aria-labelledby="practice-example-title">
+<h2 id="practice-example-title">닫힌 칸 세 개로 배우는 확정 추론</h2>
+<p>아래는 경계의 일부만 따로 그린 학습용 도식입니다. A·B·C는 닫힌 칸이며, 각 숫자에 닿는 미확인 칸은 설명에 적힌 칸뿐이라고 가정합니다. 실제 판에서는 도식 밖의 인접 칸도 반드시 세어야 합니다.</p>
+<pre style="overflow-x:auto;padding:16px;border:1px solid currentColor;line-height:1.8" aria-label="연습 문제의 조건">닫힌 칸:  A  B  C
+단서 ①: A+B = 1
+단서 ②: A+B+C = 1</pre>
+<h3>직접 판단해 보기</h3><p>A와 B 중 어디가 지뢰인지 모를 때 C를 열어도 될까요?</p>
+<details><summary>정답과 판단 근거 확인</summary><p>C는 안전합니다. A와 B에 이미 지뢰 한 개가 있어야 하므로, 세 칸 전체에도 지뢰가 하나라는 두 번째 단서에서 C에 지뢰가 있을 여지가 없습니다. A와 B의 개별 위치는 아직 확정되지 않습니다.</p></details>
+<h3>조건을 바꿔 다시 풀기</h3><p>두 번째 단서가 A+B+C=2로 바뀐다면 C가 지뢰입니다. 숫자의 모양을 외우기보다 두 단서가 공유하는 칸을 빼서 남는 조건을 읽으세요.</p>
+<h3>이 예시에서 피할 실수</h3><p>깃발을 먼저 꽂고 그 깃발을 증거로 다시 사용하는 것은 순환 추론입니다. 확정되지 않은 깃발이 있다면 연쇄 열기를 쓰기 전에 원래 숫자 조건부터 복원하세요.</p>
+<p><small>학습용 예시 보강: <time datetime="2026-12-16">2026년 12월 16일</time></small></p>
+</section>
+<!-- PRACTICE_EXAMPLE_END -->
+</article>
 
       <section id="related-games" class="featured-games" aria-labelledby="related-games-title">
         <div class="section-heading">
@@ -149,7 +164,7 @@
       </nav>
       <p class="copyright">© <span id="year"></span> Hanpan Game. All rights reserved.</p>
     </footer>
-    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"지뢰찾기 기본 규칙: 숫자 힌트로 안전한 칸 찾는 법","description":"지뢰찾기에서 숫자 힌트를 읽는 방법, 깃발 사용 기준, 확정 칸과 추측 칸을 구분하는 초보 공략을 정리했습니다.","datePublished":"2026-07-22","dateModified":"2026-10-02","inLanguage":"ko-KR","mainEntityOfPage":"https://hanpangames.kr/guides/mines-beginner-guide/","author":{"@type":"Organization","name":"Hanpan Game"},"publisher":{"@type":"Organization","name":"Hanpan Game","url":"https://hanpangames.kr"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://hanpangames.kr/"},{"@type":"ListItem","position":2,"name":"가이드","item":"https://hanpangames.kr/guides/"},{"@type":"ListItem","position":3,"name":"지뢰찾기 기본 규칙: 숫자 힌트로 안전한 칸 찾는 법","item":"https://hanpangames.kr/guides/mines-beginner-guide/"}]}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"지뢰찾기 기본 규칙: 숫자 힌트로 안전한 칸 찾는 법","description":"지뢰찾기에서 숫자 힌트를 읽는 방법, 깃발 사용 기준, 확정 칸과 추측 칸을 구분하는 초보 공략을 정리했습니다.","datePublished":"2026-07-22","dateModified":"2026-12-16","inLanguage":"ko-KR","mainEntityOfPage":"https://hanpangames.kr/guides/mines-beginner-guide/","author":{"@type":"Organization","name":"Hanpan Game"},"publisher":{"@type":"Organization","name":"Hanpan Game","url":"https://hanpangames.kr"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://hanpangames.kr/"},{"@type":"ListItem","position":2,"name":"가이드","item":"https://hanpangames.kr/guides/"},{"@type":"ListItem","position":3,"name":"지뢰찾기 기본 규칙: 숫자 힌트로 안전한 칸 찾는 법","item":"https://hanpangames.kr/guides/mines-beginner-guide/"}]}]}</script>
     <script src="/assets/app.js?v=20260820-blockdrop" defer></script>
   </body>
 </html>
