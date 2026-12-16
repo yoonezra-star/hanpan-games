@@ -1,6 +1,15 @@
 import fs from 'node:fs';
 
 const examples = {
+  'freecell-classic-strategy': {
+    title: '빈 열을 목적지로 쓰면 이동 한도가 달라집니다',
+    intro: '한판게임 프리셀의 묶음 이동 한도는 (빈 임시칸 수 + 1)에 사용 가능한 빈 열 하나마다 2를 곱해 계산합니다. 목적지가 빈 열이면 그 열은 보조 작업 공간에서 제외합니다. 카드 묶음은 색이 번갈아 나오며 숫자가 하나씩 내려가야 합니다.',
+    board: '빈 임시칸: 2개\n빈 열: 1개\n옮길 묶음: 검정 7 → 빨강 6 → 검정 5 → 빨강 4',
+    question: '이 네 장을 비어 있는 열로 한 번에 옮길 수 있을까요?',
+    answer: '옮길 수 없습니다. 유일한 빈 열을 목적지로 쓰면 보조 빈 열은 0개입니다. 한도는 (2+1)×1=3장이므로 네 장 묶음은 거절됩니다. 일반 최대 묶음 표시와 특정 목적지로 옮길 때의 한도가 다를 수 있는 이유입니다.',
+    followup: '목적지가 빨강 8로 끝나는 다른 열이라면 빈 열 하나를 보조 공간으로 쓸 수 있습니다. 한도는 (2+1)×2=6장으로 늘어 네 장을 옮길 수 있습니다. 네 장을 빈 열로 옮기려면 임시칸을 하나 더 비워 4장 한도를 만들거나 별도의 빈 열을 추가로 확보해야 합니다.',
+    mistake: '한도가 충분해도 색과 숫자 연결이 틀리면 이동할 수 없습니다. 묶음 내부 순서, 목적지 카드와 첫 카드의 연결, 목적지를 제외한 작업 공간 순서로 확인하세요. 임시칸에 있는 카드를 치울 때는 그 카드의 복귀 경로까지 계획해야 합니다.',
+  },
   'tic-tac-toe-strategy': {
     title: '상대의 대각선 모서리 포크 막기',
     intro: 'X가 먼저 시작해 왼쪽 위와 오른쪽 아래를 차지하고, O가 중앙에 있는 상황입니다. 지금은 O 차례입니다. 숫자는 위에서 아래, 왼쪽에서 오른쪽 순서의 칸 번호입니다.',
@@ -58,6 +67,7 @@ const examples = {
 };
 
 for (const [id, item] of Object.entries(examples)) {
+  if (process.argv[2] && process.argv[2] !== id) continue;
   const file = `public/guides/${id}/index.html`;
   let html = fs.readFileSync(file, 'utf8');
   html = html.replace(/\s*<!-- PRACTICE_EXAMPLE_START -->[\s\S]*?<!-- PRACTICE_EXAMPLE_END -->/g, '');
@@ -77,7 +87,7 @@ for (const [id, item] of Object.entries(examples)) {
   html = html.replace(/"dateModified":"[^"]+"/g, '"dateModified":"2026-12-16"');
   fs.writeFileSync(file, html.replace(/[\t ]+$/gm, ''));
   const gameId = { 'tic-tac-toe-strategy': 'tic-tac-toe', 'brick-break-strategy': 'brick-break', 'snake-garden-guide': 'snake-garden', 'mines-beginner-guide': 'mines', 'twenty-48-strategy': 'twenty-48', 'sudoku-classic-guide': 'sudoku-mini' }[id];
-  const gameFile = `public/games/${gameId}/index.html`;
+  const gameFile = `public/games/${gameId || (id === 'freecell-classic-strategy' ? 'freecell-classic' : '')}/index.html`;
   let gameHtml = fs.readFileSync(gameFile, 'utf8');
   gameHtml = gameHtml.replace(/\s*<!-- PRACTICE_LINK_START -->[\s\S]*?<!-- PRACTICE_LINK_END -->/g, '');
   const practiceLink = `\n<!-- PRACTICE_LINK_START --><p><a href="/guides/${id}/#practice-example-title">연습 문제: ${item.title}</a> — 조건을 읽고 판단한 뒤 정답과 근거를 확인하세요.</p><!-- PRACTICE_LINK_END -->\n`;
