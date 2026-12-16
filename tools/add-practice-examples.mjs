@@ -116,3 +116,10 @@ for (const [id, item] of Object.entries(examples)) {
   fs.writeFileSync(gameFile, gameHtml.replace(/[\t ]+$/gm, ''));
   console.log(`Updated ${id}`);
 }
+
+const homeFile = 'public/index.html';
+let home = fs.readFileSync(homeFile, 'utf8');
+if (!home.includes('href="/guides/tic-tac-toe-strategy/#ticPractice"')) {
+  home = home.replace('<a class="featured-link" href="/guides/mines-beginner-guide/">', '<a class="featured-link" href="/guides/tic-tac-toe-strategy/#ticPractice"><strong>틱택토 전술 연습장</strong><span>다섯 문제로 승리·차단·포크를 판단하고 틀린 유형을 다시 풀어보세요.</span></a>\n    <a class="featured-link" href="/guides/mines-beginner-guide/">');
+  fs.writeFileSync(homeFile, home);
+}

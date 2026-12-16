@@ -86,6 +86,12 @@ const updatedLocations = new Set([
 ]);
 
 function withLastModified(entry) {
+  const decemberPaths = new Set(['/', '/about/', '/contact/', '/updates/', ...['mines-beginner-guide', 'twenty-48-strategy', 'sudoku-classic-guide', 'brick-break-strategy', 'snake-garden-guide', 'tic-tac-toe-strategy', 'freecell-classic-strategy'].map(id => `/guides/${id}/`), ...['mines', 'twenty-48', 'sudoku-mini', 'brick-break', 'snake-garden', 'tic-tac-toe', 'freecell-classic'].map(id => `/games/${id}/`)]);
+  if (decemberPaths.has(new URL(entry.location).pathname)) {
+    return /<lastmod>[^<]+<\/lastmod>/.test(entry.block)
+      ? entry.block.replace(/<lastmod>[^<]+<\/lastmod>/, '<lastmod>2026-12-16</lastmod>')
+      : entry.block.replace('</url>', '<lastmod>2026-12-16</lastmod></url>');
+  }
   if (!updatedLocations.has(entry.location)) return entry.block;
   if (/<lastmod>[^<]+<\/lastmod>/.test(entry.block)) {
     return entry.block.replace(/<lastmod>[^<]+<\/lastmod>/, "<lastmod>2026-10-02</lastmod>");
